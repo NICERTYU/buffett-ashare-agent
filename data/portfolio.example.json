@@ -1,0 +1,28 @@
+{
+  "account_currency": "CNY",
+  "total_capital_target": 100000,
+  "cash_available": 50000,
+  "reverse_repo": [
+    {
+      "amount": 20000,
+      "maturity_date": "2026-01-15",
+      "note": "示例：国债逆回购，到期后若无击球机会则继续滚动"
+    }
+  ],
+  "positions": [
+    {
+      "code": "600900",
+      "name": "长江电力",
+      "sector": "utilities_hydro",
+      "shares": 1000,
+      "avg_cost": 28.0
+    }
+  ],
+  "fee_model": {
+    "commission_rate": 0.00025,
+    "min_commission": 5.0,
+    "stamp_duty_sell": 0.0005,
+    "transfer_fee_rate": 1e-05
+  },
+  "last_updated": "2026-01-01T00:00:00"
+}

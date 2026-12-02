@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "ashare-buffett-tools": {
+      "command": "/ABSOLUTE/PATH/TO/buffett-ashare-agent/mcp_servers/.venv/bin/python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/buffett-ashare-agent/mcp_servers/ashare_mcp.py"
+      ]
+    }
+  }
+}

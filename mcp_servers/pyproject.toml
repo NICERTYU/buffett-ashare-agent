@@ -1,0 +1,11 @@
+[project]
+name = "ashare-buffett-tools"
+version = "0.1.0"
+description = "FastMCP server: A-share quotes, valuation, announcements, repo rates and push notifications for the Buffett portfolio agent"
+requires-python = ">=3.10"
+dependencies = [
+  "akshare>=1.15",
+  "fastmcp>=2.10",
+  "pandas>=2.0",
+  "pymupdf>=1.24",
+]

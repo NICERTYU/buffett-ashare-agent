@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-01-01",
+  "note": "示例观察池模板：请复制为 data/watchlist.json 后按自身研究修改，或运行 Agent 1 (buffett-stock-scout) / Agent 2 (buffett-earnings-valuation) 自动扩充与重估。以下价位与参数仅为字段格式示例，不构成任何投资建议。",
+  "risk_limits": {
+    "lot_size": 100,
+    "financial_max": 0.55,
+    "single_stock_max": 0.3,
+    "insurance_group_max": 0.32,
+    "cash_floor_min": 0.1,
+    "cash_floor_target": 0.15,
+    "max_watchlist_size": 35,
+    "blocked_boards": [
+      "chinext",
+      "star",
+      "bj",
+      "hk_connect"
+    ],
+    "auto_unlock_boards_by_assets": true,
+    "board_thresholds": {
+      "chinext": 100000,
+      "star": 500000,
+      "bj": 500000,
+      "hk_connect": 500000
+    },
+    "single_stock_exceptions": {},
+    "concentration_mode": "soft_advisory"
+  },
+  "stocks": [
+    {
+      "code": "600900",
+      "name": "长江电力",
+      "sector": "utilities_hydro",
+      "role": "core_holding",
+      "zones_basis_date": "2026-01-01",
+      "intrinsic_value": 30.0,
+      "buy_zone": 24.0,
+      "strong_buy": 21.0,
+      "sell_zone": 36.0,
+      "lots_per_signal": {
+        "buy": 1,
+        "strong_buy": 2,
+        "sell": 1
+      },
+      "valuation_guard": {
+        "pe_ttm_max": 20.0,
+        "dividend_yield_min": 0.035
+      },
+      "thesis": "示例条目：大型水电特许经营权，自由现金流充沛且分红稳定；主要证伪点为来水长期异常偏枯、电价机制不利调整或高溢价跨界并购。",
+      "last_report_period": "2025-09-30"
+    },
+    {
+      "code": "601601",
+      "name": "中国太保",
+      "sector": "financial_insurance",
+      "role": "watchlist",
+      "zones_basis_date": "2026-01-01",
+      "intrinsic_value": 36.0,
+      "buy_zone": 28.0,
+      "strong_buy": 24.0,
+      "sell_zone": 45.0,
+      "lots_per_signal": {
+        "buy": 1,
+        "strong_buy": 2,
+        "sell": 1
+      },
+      "valuation_guard": {
+        "pb_max": 1.0,
+        "dividend_yield_min": 0.035
+      },
+      "thesis": "示例条目：产险低成本浮存金与稳健分红提供安全垫；主要证伪点为长期利差损恶化、产险综合成本率持续超过 100% 或分红政策逆转。",
+      "last_report_period": "2025-09-30"
+    },
+    {
+      "code": "600029",
+      "name": "南方航空",
+      "sector": "aviation",
+      "role": "blacklist",
+      "zones_basis_date": "2026-01-01",
+      "buy_zone": null,
+      "strong_buy": null,
+      "sell_zone": null,
+      "thesis": "示例黑名单：典型高杠杆重资产强周期资本黑洞，长期自由现金流与回报率不稳定，永久排除。"
+    }
+  ]
+}

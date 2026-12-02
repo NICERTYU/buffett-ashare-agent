@@ -1,0 +1,26 @@
+# Secrets & local machine config
+.env
+.agents/mcp_config.json
+
+# Python & virtual environment
+mcp_servers/.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Personal portfolio, watchlist, research archive & runtime cache
+# (Clone users should copy *.example.json to create their own files)
+data/portfolio.json
+data/ledger_history.jsonl
+data/watchlist.json
+data/watchlist_history.jsonl
+data/research/
+data/backups/
+data/cache/
+
+# Runtime logs & push notification outbox
+logs/
+
+# OS & editor files
+.DS_Store
