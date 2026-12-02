@@ -272,3 +272,9 @@ mcp_servers/.venv/bin/python scripts/watchlist_cli.py undo
 
 > [!WARNING]
 > This project is provided strictly for personal research, educational purposes, and agent engineering reference. **Nothing in this repository constitutes investment advice, security recommendations, or a guarantee of returns.** Equity investing carries market and capital-loss risk; users are solely responsible for all independent investment judgments and live brokerage executions.
+
+---
+
+## 📬 Contact
+
+Questions, feedback, or collaboration ideas are welcome via email: [807487464@qq.com](mailto:807487464@qq.com)
