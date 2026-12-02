@@ -14,7 +14,7 @@
 
 **Deterministic Code Enforces the Guardrails · LLMs Perform First-Principles Valuation · Humans Hold the Order Key**
 
-[Design Philosophy](#core-design) · [Architecture](#architecture) · [3-Agent Workflow](#agents) · [Risk Guardrails](#guardrails) · [MCP Tools](#mcp-tools) · [Structure](#structure) · [Quick Start](#quick-start) · [Daily CLI](#workflow)
+[Design Philosophy](#core-design) · [Architecture](#architecture) · [3-Agent Workflow](#agents) · [Risk Guardrails](#guardrails) · [MCP Tools](#mcp-tools) · [Structure](#structure) · [Quick Start](#quick-start) · [Daily CLI](#workflow) · [Roadmap](#roadmap)
 
 </div>
 
@@ -254,6 +254,17 @@ mcp_servers/.venv/bin/python scripts/watchlist_cli.py remove --code 600000 --rea
 mcp_servers/.venv/bin/python scripts/watchlist_cli.py unfreeze --code 600000 --note "Verified one-off accounting item"
 mcp_servers/.venv/bin/python scripts/watchlist_cli.py undo
 ```
+
+---
+
+<a id="roadmap"></a>
+
+## 🗺️ Roadmap
+
+| Module | Status | Planned Capabilities |
+| :--- | :---: | :--- |
+| **Multi-Agent Interaction** | 🚧 Planned | Evolve from scheduled sequential pipelines into real-time multi-agent interaction and cross-examination—enabling structured multi-round debates across Stock Scout, Earnings Analyst, Portfolio CIO, and a devil's-advocate risk reviewer on moats, falsification risks, and position sizing with full decision trails. |
+| **Web Finance Workbench** | 🚧 Planned | Build a visual Web finance workstation integrating real-time NAV and allocation dashboards, watchlist intrinsic-value discount rankings, 3-tier strike-zone radars, primary earnings/research report browsing, multi-agent interaction playback, and interactive `simulate_plan` rebalancing & ledger approval controls. |
 
 ---
 

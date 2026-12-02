@@ -14,7 +14,7 @@
 
 **确定性代码守红线 · 大模型做第一性原理估值 · 人类握紧最终下单键**
 
-[核心理念](#core-design) · [系统架构](#architecture) · [三 Agent 协作](#agents) · [风控护城河](#guardrails) · [MCP 工具](#mcp-tools) · [目录结构](#structure) · [快速开始](#quick-start) · [日常协同](#workflow)
+[核心理念](#core-design) · [系统架构](#architecture) · [三 Agent 协作](#agents) · [风控护城河](#guardrails) · [MCP 工具](#mcp-tools) · [目录结构](#structure) · [快速开始](#quick-start) · [日常协同](#workflow) · [更新计划](#roadmap)
 
 </div>
 
@@ -254,6 +254,17 @@ mcp_servers/.venv/bin/python scripts/watchlist_cli.py remove --code 600000 --rea
 mcp_servers/.venv/bin/python scripts/watchlist_cli.py unfreeze --code 600000 --note "复核属一次性会计波动"
 mcp_servers/.venv/bin/python scripts/watchlist_cli.py undo
 ```
+
+---
+
+<a id="roadmap"></a>
+
+## 🗺️ 后续更新计划（Roadmap）
+
+| 模块 | 状态 | 规划方向 |
+| :--- | :---: | :--- |
+| **多 Agent 交互协作** | 🚧 规划中 | 从当前的定时串行流水线升级为多 Agent 实时交互与交叉质询：支持选股猎手、财报分析师、组合 CIO 与风控/反方审查角色就标的护城河、证伪风险与仓位配置展开多轮结构化辩论，留存完整决策依据链路。 |
+| **Web Finance 工作台** | 🚧 规划中 | 构建可视化 Web 金融投资工作台：一站式集成账户净值与仓位总览、全观察池相对内在价值折价排行、三档击球雷达、官方财报与研报归档浏览、多 Agent 交互过程回放，以及可视化 `simulate_plan` 调仓试算与人工成交入账面板。 |
 
 ---
 
