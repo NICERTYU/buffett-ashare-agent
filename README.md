@@ -1,6 +1,6 @@
 # 巴菲特 A 股三 Agent 投资系统（Google Antigravity）
 
-6 万元低频价值账户的 **伯克希尔式三 Agent 投资管理工作区**。架构遵循 **确定性状态文件（JSON）+ 确定性工具（FastMCP + AkShare + PyMuPDF）+ 常驻铁律（Rules）+ 三大投资流程（Skills）+ 工程级防篡改（Hooks）+ 定时调度（Automations）**。行情、红线、手数校验 100% 由确定性代码执行；选股、财报估值、动态仓位三大核心投资判断全部由 **Gemini 4 Neon (Extra High)** 大模型从第一性原理自主完成；最终下单键与真实账本确认权始终留给人工。
+**伯克希尔式三 Agent 投资管理工作区**。架构遵循 **确定性状态文件（JSON）+ 确定性工具（FastMCP + AkShare + PyMuPDF）+ 常驻铁律（Rules）+ 三大投资流程（Skills）+ 工程级防篡改（Hooks）+ 定时调度（Automations）**。行情、红线、手数校验 100% 由确定性代码执行；选股、财报估值、动态仓位三大核心投资判断全部由 **Gemini 4 Neon (Extra High)** 大模型从第一性原理自主完成；最终下单键与真实账本确认权始终留给人工。
 
 ## 三 Agent 伯克希尔协作架构
 
