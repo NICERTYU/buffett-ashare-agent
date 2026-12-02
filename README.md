@@ -4,6 +4,8 @@
 
 **Berkshire-Style 3-Agent A-Share Value Investing Workspace for Google Antigravity**
 
+**简体中文** | [English](README_EN.md)
+
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![FastMCP](https://img.shields.io/badge/FastMCP-14%20Tools-0F766E?style=flat-square)](mcp_servers/ashare_mcp.py)
 [![Data](https://img.shields.io/badge/Data-AkShare%20%2B%20CNINFO%20PDF-1D4ED8?style=flat-square)](mcp_servers/pyproject.toml)
